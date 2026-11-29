@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-27T21:25:33.419Z",
+  "episode_id": "EP015",
+  "target": {
+    "task": "EP015 미러 Phase 1 완성. 다음 Phase에서 canonical 시트와 패널 단일 진원을 입력으로 사용한다.",
+    "panel_id": "p4-3",
+    "page_number": 4
+  },
+  "creator_contract": {
+    "creative_actor": "codex",
+    "sole_creative_actor": true,
+    "deterministic_system_roles": [
+      "schema_validation",
+      "state_storage",
+      "context_retrieval",
+      "prompt_assembly",
+      "file_tracking",
+      "text_and_page_rendering"
+    ],
+    "human_roles": [
+      "goal_input",
+      "exception_resolution",
+      "release_approval"
+    ]
+  },
+  "current_work": {
+    "repository_phase": "phase2_characters",
+    "episode_state": {
+      "title": "미러",
+      "status": "in_progress",
+      "current_phase": "phase2_characters",
+      "phases": {
+        "phase0": {
+          "status": "completed",
+          "score": null,
+          "note": "시즌3 각색안 승인(2026-11-19 08:34) — 6화 아크 내 S3E04 실행"
+        },
+        "phase0.5": {
+          "status": "completed",
+          "score": null,
+          "note": "EP001~014 성경·화풍 계승"
+        },
+        "phase1": {
+          "status": "completed",
+          "score": 44,
+          "note": "15쪽 45컷, 무언 풀페이지 4장. Story Lock은 사람 결정 대기; Phase 1 자기평가 44/50.",
+          "prompt_version": "v5.1-single-source-s3e04-charlock-v6",
+          "sub_files": [
+            "story/analysis.md",
+            "story/outline.md",
+            "story/scenes.md",
+            "script/script.md",
+            "script/script.json",
+            "script/panel-script.json"
+          ]
+        },
+        "phase2": {
+          "status": "pending"
+        },
+        "phase3": {
+          "status": "pending"
+        },
+        "phase4": {
+          "status": "pending"
+        },
+        "phase5": {
+          "status": "pending"
+        },
+        "phase6": {
+          "status": "pending"
+        }
+      },
+      "season": 3,
+      "source": "episodes/EP015/story/source-story.md",
+      "note": "2026-11-27 새벽 생산 크론 착수 — 승인된 시즌3 아크 실행 (agent:daeguru cron:cle3-daily-production). EP014(S3E03) 완성·발행 승인 대기 중 다음 화 진행."
+    },
+    "handoff": {
+      "current_goal": "EP015 미러 Phase 1 완성. 다음 Phase에서 canonical 시트와 패널 단일 진원을 입력으로 사용한다.",
+      "current_phase": "phase2_characters",
+      "target_panel_id": null,
+      "completed": [
+        "Phase 1: 15쪽 45컷, 무언 풀페이지 p1·6·11·15",
+        "script.json 및 파생 storyboard.json 스키마 통과",
+        "Story Lock은 pending"
+      ],
+      "next_actions": [
+        "EP006 왕먀오·스치친, EP010 양동 canonical 시트 확인 후 Phase 2 진행",
+        "1379는 EP014 앰버 실루엣, 소페르는 비인간형 녹색 기하 유지",
+        "Phase 2 시작 전 Creation Context Pack 재생성"
+      ],
+      "blockers": [],
+      "human_decisions": [
+        "EP015 Story Lock 검토",
+        "Phase 5 통과 후 Release Approval"
+      ]
+    }
+  },
+  "panel_intent": {
+    "panel_id": "p4-3",
+    "page_number": 4,
+    "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 녹색 패치 출력의 빈 블록 줄을 인류 필름 뒤로 비춘다. 비유의 우회와 쉼의 위치만 맞물리고 숫자·문장은 모두 비어 있다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+    "camera_angle": "투과광 근경",
+    "visual_type": "normal",
+    "characters_in_frame": [
+      "왕먀오",
+      "양동"
+    ],
+    "reference_assets": [
+      "episodes/EP006/characters/assets/wangmiao-canonical.png",
+      "episodes/EP010/characters/assets/yangdong-canonical.png"
+    ],
+    "image_path": "episodes/EP015/panels/assets/p4-3.png",
+    "generation_status": "pending"
+  },
+  "context": {
+    "source_refs": [
+      {
+        "id": "source-decisions-1",
+        "type": "decisions",
+        "path": "episodes/EP015/decisions/implementation-notes.json",
+        "purpose": "과거 결정의 근거와 승인 상태",
+        "required": false
+      },
+      {
+        "id": "source-policy-2",
+        "type": "policy",
+        "path": "config/panel-generation-policy.json",
+        "purpose": "동시성, 재시도, QA와 에스컬레이션 기준",
+        "required": true
+      }
+    ],
+    "bible": {
+      "id": "three-body-common-bible",
+      "version": "1.0.0",
+      "status": "approved",
+      "source": {
+        "mode": "inherited_series_baseline",
+        "path": "series/bible/common.json",
+        "registry_path": "series/bible/registry.json",
+        "delta_path": null
+      },
+      "visual_style": {
+        "id": "style-cle3-series-v1",
+        "status": "approved",
+        "immutable_traits": [
+          "굵고 깨끗한 잉크 선",
+          "평면적인 셀 채색",
+          "둥글고 표현적인 캐릭터",
+          "명확한 검은 그림자",
+          "패널마다 서사 목적 하나를 우선하는 구도"
+        ],
+        "palette": [
+          "deep blue",
+          "cold grey",
+          "signal red",
+          "warm amber accent",
+          "black shadow"
+        ],
+        "rendering_rules": [
+          "이미지 안에 정확한 한글 대사와 자막을 생성하지 않는다.",
+          "대사·자막용 negative space를 남기고 SVG 후처리로 조립한다.",
+          "DNA와 직전 State는 고정하고 해당 패널의 Delta만 변화시킨다.",
+          "인접 컷의 카메라 크기와 각도를 의도적으로 변화시킨다."
+        ],
+        "evidence_paths": [
+          "AGENTS.md",
+          "prompts/image/v2.md",
+          "episodes/EP001/qa/qa.json"
+        ]
+      },
+      "world_rules": [],
+      "characters": [],
+      "locations": [],
+      "props": [],
+      "continuity_rules": [
+        "패널 생성 전 대상 인물·장소·소품의 reference asset과 직전 승인 패널을 함께 선택한다.",
+        "고정 DNA, 직전 State, 이번 Delta, Camera, Narrative Function을 분리해 요청한다.",
+        "정확한 한글과 숫자는 이미지 생성과 분리하고 SVG 후처리한다.",
+        "새로운 Bible 규칙은 한 번의 생성 결과만으로 approved로 승격하지 않는다."
+      ]
+    },
+    "canon_assets": [],
+    "narrative_threads": [],
+    "continuity": [],
+    "preferences": [],
+    "lessons": [],
+    "constraints": [
+      {
+        "id": "constraint-one-image-per-request",
+        "severity": "must",
+        "rule": "gpt-image-2에는 요청당 이미지 한 장만 생성한다.",
+        "scope": {
+          "characters": [],
+          "panel_ids": [],
+          "tags": [
+            "global",
+            "generation"
+          ]
+        },
+        "source_path": "config/panel-generation-policy.json"
+      },
+      {
+        "id": "constraint-preserve-original-candidates",
+        "severity": "must",
+        "rule": "원본과 탈락 후보를 덮어쓰지 않고 선택된 결과만 정식 패널로 승격한다.",
+        "scope": {
+          "characters": [],
+          "panel_ids": [],
+          "tags": [
+            "global",
+            "candidate-selection"
+          ]
+        },
+        "source_path": "docs/ASSET-STORAGE-POLICY.md"
+      },
+      {
+        "id": "constraint-human-release-approval",
+        "severity": "must",
+        "rule": "Codex가 모든 창작 행동을 수행하더라도 최종 공개는 사람의 Release Approval 이후에만 실행한다.",
+        "scope": {
+          "characters": [],
+          "panel_ids": [],
+          "tags": [
+            "global",
+            "approval"
+          ]
+        },
+        "source_path": "docs/AI-COLLABORATION-PROTOCOL.md"
+      }
+    ]
+  },
+  "governance": {
+    "preflight_status": "ready_with_assumptions",
+    "pending_human_decisions": [
+      {
+        "id": "HD-001",
+        "question": "현재 완료 Phase를 다음 작업의 공식 기준선으로 승인할 것인가?",
+        "status": "pending",
+        "blocking": false
+      },
+      {
+        "id": "HD-002",
+        "question": "EP015의 Phase 5 통과 후 공개 배포를 승인할 것인가?",
+        "status": "pending",
+        "blocking": true
+      }
+    ],
+    "pending_gates": [
+      {
+        "id": "story-lock",
+        "label": "Story Lock",
+        "phase": "phase1",
+        "status": "pending",
+        "blocking": false,
+        "approved_by": null,
+        "approved_at": null,
+        "evidence": [
+          "episodes/EP015/script/script.md"
+        ],
+        "notes": "해당 Phase 산출물이 준비되면 사람이 방향과 가치를 승인한다."
+      },
+      {
+        "id": "character-lock",
+        "label": "Character Lock",
+        "phase": "phase2",
+        "status": "pending",
+        "blocking": false,
+        "approved_by": null,
+        "approved_at": null,
+        "evidence": [],
+        "notes": "해당 Phase 산출물이 준비되면 사람이 방향과 가치를 승인한다."
+      },
+      {
+        "id": "storyboard-lock",
+        "label": "Storyboard Lock",
+        "phase": "phase3",
+        "status": "pending",
+        "blocking": false,
+        "approved_by": null,
+        "approved_at": null,
+        "evidence": [],
+        "notes": "해당 Phase 산출물이 준비되면 사람이 방향과 가치를 승인한다."
+      },
+      {
+        "id": "release",
+        "label": "Release Approval",
+        "phase": "phase6",
+        "status": "pending",
+        "blocking": true,
+        "approved_by": null,
+        "approved_at": null,
+        "evidence": [],
+        "notes": "Phase 5 QA 통과 후 사람이 공개 가치를 최종 승인한다."
+      }
+    ]
+  },
+  "retrieval": {
+    "matched_characters": [
+      "왕먀오",
+      "양동"
+    ],
+    "matched_panel_id": "p4-3",
+    "omitted_counts": {
+      "canon_assets": 0,
+      "narrative_threads": 0,
+      "continuity": 0,
+      "preferences": 0,
+      "lessons": 0,
+      "constraints": 0,
+      "bible_world_rules": 0,
+      "bible_characters": 2,
+      "bible_locations": 0,
+      "bible_props": 0
+    }
+  }
+}

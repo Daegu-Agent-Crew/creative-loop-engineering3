@@ -1,0 +1,855 @@
+{
+  "episode_id": "EP015",
+  "version": 1,
+  "source": "episodes/EP015/story/source-story.md#S3E04",
+  "panels": [
+    {
+      "panel_id": "p1-1",
+      "page_number": 1,
+      "scene_number": 1,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 새벽 제네바 관제실을 한 장의 수직 대칭 공간으로 그린다. 전경 아래에는 큰 뿔테 안경과 청회색 셔츠의 왕먀오가 EP014의 앰버 회신창을 기다린다. 맞은편 유리 반사 너머는 실제 위치를 알 수 없는 비인간형 소페르 시뮬레이터: 녹색 패치 블록, 톱니파, 글리치 기하가 인류의 빈 보고서 슬롯을 향한다. 두 화면은 서로를 비추되 연결 방식은 아직 보이지 않는다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "풀페이지 대칭 와이드",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "silence",
+      "text": [],
+      "color_palette": "청회색·녹색·앰버"
+    },
+    {
+      "panel_id": "p2-1",
+      "page_number": 2,
+      "scene_number": 2,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 제네바 관제실의 왕먀오 안경 안에 EP014에서 보낸 짧은 질문의 앰버 빈 줄과 새 수신 빛이 겹친다. 화면 중심은 후처리 문장용으로 비운다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "안경 극근접",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "impact",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "1379",
+          "text": "같은 길이 같은 입은 아니다."
+        }
+      ],
+      "color_palette": "청회색·앰버·녹색"
+    },
+    {
+      "panel_id": "p2-2",
+      "page_number": 2,
+      "scene_number": 2,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 스치친이 관제실 문턱에서 꺼진 담배를 쥐고 앰버 창을 곁눈질한다. 뒤의 녹색 패치 화면은 계속 갱신된다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "문턱 사선 중경",
+      "characters_in_frame": [
+        "스치친"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "스치친",
+          "text": "대답처럼 들리지만, 신원은 여전히 비었군."
+        }
+      ],
+      "color_palette": "청회색·앰버·녹색"
+    },
+    {
+      "panel_id": "p2-3",
+      "page_number": 2,
+      "scene_number": 2,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 앰버 창을 독립 복제 저장소로 옮긴다. 원본 화면과 복제 화면 사이에 검은 간극을 둔다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "책상 탑숏",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "발신 계통만 확인됐어요. 누가 말하는지는 아닙니다."
+        }
+      ],
+      "color_palette": "청회색·앰버·녹색"
+    },
+    {
+      "panel_id": "p2-4",
+      "page_number": 2,
+      "scene_number": 2,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 관제실 유리벽에 앰버 창을 보는 두 사람과 녹색 화면을 보는 그들의 반사가 서로 다른 방향을 향한다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "유리벽 반사 와이드",
+      "characters_in_frame": [
+        "왕먀오",
+        "스치친"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "스치친",
+          "text": "창이 열렸으면, 저쪽도 우리 창을 보겠지."
+        }
+      ],
+      "color_palette": "청회색·앰버·녹색"
+    },
+    {
+      "panel_id": "p3-1",
+      "page_number": 3,
+      "scene_number": 3,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 책상 위 세 장의 투명 비교판을 펼친다. 첫 판은 과거 인류 버그 리포트의 불규칙한 블록, 둘째는 제출 전 초안, 셋째는 소페르 패치 응답의 블록이다. 판의 글자는 비워 둔다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "수직 탑숏",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "패치가 답만 옮긴 게 아닙니다."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p3-2",
+      "page_number": 3,
+      "scene_number": 3,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오의 손끝이 리포트의 엉뚱한 우회 순서를 표시한 둥근 구멍을 따라간다. 패치 쪽에도 동일한 구멍 배열이 있다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "손 극근접",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "우리가 돌아가는 순서까지 따라왔어요."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p3-3",
+      "page_number": 3,
+      "scene_number": 3,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 스치친이 세 판을 옆에서 보고, 제출하지 않은 초안 판을 한쪽으로 분리한다. 녹색 반사는 두 판에만 닿는다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "측면 허리샷",
+      "characters_in_frame": [
+        "스치친",
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "스치친",
+          "text": "우연인지, 훔친 건지 가려야지."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p3-4",
+      "page_number": 3,
+      "scene_number": 3,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 패치 창의 직선 블록 사이에서 인류 보고서 특유의 갑작스러운 옆길 모양을 발견한다. 안경에 녹색 꺾임이 크게 비친다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "안경 너머 극근접",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "impact",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "소페르가 우리의 결론보다 질문하는 법을 베꼈습니다."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p4-1",
+      "page_number": 4,
+      "scene_number": 4,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 양동이 EP010 시트의 모습으로 별도 보관함에서 제출 시점이 다른 인류 보고서 복제본을 꺼낸다. 봉인 원본은 닫힌 채 뒤 선반에 남는다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "보관함 측면",
+      "characters_in_frame": [
+        "양동"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "양동",
+          "text": "출처가 다른 묶음으로 확인해요."
+        }
+      ],
+      "color_palette": "청회색·녹색·세피아"
+    },
+    {
+      "panel_id": "p4-2",
+      "page_number": 4,
+      "scene_number": 4,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 각 보고서의 의미 없는 비유와 문장 쉼을 투명 필름의 굴곡으로 바꿔 배열한다. 일부는 규칙적, 일부는 기묘하게 비틀린다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "필름 탑숏",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "오류 수정이라면 결과만 닮아야 해요."
+        }
+      ],
+      "color_palette": "청회색·녹색·세피아"
+    },
+    {
+      "panel_id": "p4-3",
+      "page_number": 4,
+      "scene_number": 4,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 녹색 패치 출력의 빈 블록 줄을 인류 필름 뒤로 비춘다. 비유의 우회와 쉼의 위치만 맞물리고 숫자·문장은 모두 비어 있다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "투과광 근경",
+      "characters_in_frame": [
+        "왕먀오",
+        "양동"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "그런데 비유의 우회까지 남았습니다."
+        }
+      ],
+      "color_palette": "청회색·녹색·세피아"
+    },
+    {
+      "panel_id": "p4-4",
+      "page_number": 4,
+      "scene_number": 4,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 스치친이 제출하지 않은 초안 필름을 맞대지만 굴곡은 엇나간다. 그의 손과 왕먀오의 손이 각기 다른 필름을 붙든다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "양손 클로즈업",
+      "characters_in_frame": [
+        "스치친",
+        "왕먀오"
+      ],
+      "visual_type": "impact",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "스치친",
+          "text": "안 보낸 것엔 안 묻었어. 제출이 문이었군."
+        }
+      ],
+      "color_palette": "청회색·녹색·세피아"
+    },
+    {
+      "panel_id": "p5-1",
+      "page_number": 5,
+      "scene_number": 5,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 관제실 긴 책상에서 왕먀오가 제출된 필름 세 장과 미제출 필름 한 장을 색 없는 빈 받침에 분리한다. 녹색 패치 빛은 제출된 세 장만 잇는다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "긴 책상 로우앵글",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "세 번 모두, 제출 뒤에만 나타났습니다."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p5-2",
+      "page_number": 5,
+      "scene_number": 5,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 양동이 독립 시계 모양의 빈 원판을 세 위치에 놓아 선후 관계를 표시한다. 정확한 숫자는 없다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "원판 탑숏",
+      "characters_in_frame": [
+        "양동"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "양동",
+          "text": "시간 순서도 거꾸로 될 수 없어요."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p5-3",
+      "page_number": 5,
+      "scene_number": 5,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 녹색 블록 내부의 갈래가 새로 확장되는 기하를 가리킨다. 오류를 고친 선은 짧고, 인류식 연상 갈래는 길어진다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "화면 사선 근접",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "impact",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "고친 건 버그 하나. 배운 건 우리가 떠올리는 방식입니다."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p5-4",
+      "page_number": 5,
+      "scene_number": 5,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 스치친이 보고서 꾸러미를 닫으려다 멈춘다. 뒤 벽의 감시 렌즈 안에 보고서를 읽는 왕먀오가 작게 갇힌다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "렌즈 시점",
+      "characters_in_frame": [
+        "스치친",
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "스치친",
+          "text": "무기가 그대로 누출구였네."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p6-1",
+      "page_number": 6,
+      "scene_number": 6,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 풀페이지 무언. 왼쪽 제네바 관제실의 청회색 공간에서 왕먀오와 스치친은 녹색 패치 로그를 읽는다. 오른쪽은 위치 불명의 소페르 모니터링 공간으로 인간형 없이 녹색 터미널 블록·톱니파·글리치 기하만이 인류 버그 리포트의 빈 카드들을 읽는다. 중앙의 앰버 창은 작은 거울축이다. 각 화면 속에 반대편 실험실이 다시 보이고 그 안에 또 작은 화면이 반복되어 무한 반사로 사라진다. 얼굴 있는 외계 존재는 없다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "풀페이지 초광각 대칭",
+      "characters_in_frame": [
+        "왕먀오",
+        "스치친"
+      ],
+      "visual_type": "silence",
+      "text": [],
+      "color_palette": "청회색·녹색·앰버"
+    },
+    {
+      "panel_id": "p7-1",
+      "page_number": 7,
+      "scene_number": 7,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 거울 화면에서 눈을 떼지 못한다. 안경의 양 렌즈에 서로 반대 방향의 녹색 톱니파가 맺힌다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "정면 얼굴 근경",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "impact",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "우리가 소페르를 디버깅하는 동안, 저쪽도 우리를 디버깅했어요."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p7-2",
+      "page_number": 7,
+      "scene_number": 7,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 스치친이 미제출 버그 리포트 한 장을 관제실의 물리적 상자에 넣는다. 녹색 빛이 상자 앞에서 끊긴다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "상자 로우앵글",
+      "characters_in_frame": [
+        "스치친"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "스치친",
+          "text": "지금 끊으면 이건 못 배운다."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p7-3",
+      "page_number": 7,
+      "scene_number": 7,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 패치 화면의 아직 미처리된 빈 줄을 가리킨다. 그 주변만 녹색 블록이 매끈하게 닫혀 있어 무엇이 빠졌는지 알 수 없다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "화면 극근접",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "그 대신 저 빈칸이 무엇인지도 못 봅니다."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p7-4",
+      "page_number": 7,
+      "scene_number": 7,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 양동이 두 화면 사이 투명 칸막이를 세운다. 한쪽엔 미제출 상자, 다른 쪽엔 열린 패치 로그가 있다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "대칭 중경",
+      "characters_in_frame": [
+        "양동",
+        "왕먀오",
+        "스치친"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "양동",
+          "text": "제출 여부와 관측 여부를 같은 결정으로 묶지 마요."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p8-1",
+      "page_number": 8,
+      "scene_number": 8,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오의 손이 제출 장치 위에서 굳는다. 미제출 리포트는 왼손, 빈 앰버 회신창은 오른편이다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "손 클로즈업",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "이걸 내면, 우리의 다음 발상까지 가르칩니다."
+        }
+      ],
+      "color_palette": "청회색·녹색·앰버"
+    },
+    {
+      "panel_id": "p8-2",
+      "page_number": 8,
+      "scene_number": 8,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 스치친이 관제실의 녹색 미처리 블록을 가리킨다. 모니터 그림자가 그의 얼굴 절반을 가린다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "측면 근경",
+      "characters_in_frame": [
+        "스치친"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "스치친",
+          "text": "안 내면 놈들이 안 고치는 줄은 영영 못 찾지."
+        }
+      ],
+      "color_palette": "청회색·녹색·앰버"
+    },
+    {
+      "panel_id": "p8-3",
+      "page_number": 8,
+      "scene_number": 8,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 사적인 연구 노트를 덮고 팀의 제출 기록을 바라본다. 앰버와 녹색 빛이 양손을 갈라 비춘다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "후방 중경",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "impact",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "연구자는 증거를 내야 해요. 하지만 제가 적의 교사라면?"
+        }
+      ],
+      "color_palette": "청회색·녹색·앰버"
+    },
+    {
+      "panel_id": "p8-4",
+      "page_number": 8,
+      "scene_number": 8,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 앰버 창에 짧은 질문을 입력한다. 글자 없는 한 줄용 넓은 여백, 녹색 제출 장치는 아직 누르지 않았다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "앰버 창 정면",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "제출하면 배웁니다. 멈추면 무엇을 잃습니까?"
+        }
+      ],
+      "color_palette": "청회색·녹색·앰버"
+    },
+    {
+      "panel_id": "p9-1",
+      "page_number": 9,
+      "scene_number": 9,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 앰버 창이 녹색 패치 화면과 물리적으로 분리된 작은 단말에서 다시 켜진다. 왕먀오의 손은 화면 밖에 두고 문장 오버레이 공간을 넓게 남긴다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "단말 정면 극근접",
+      "characters_in_frame": [],
+      "visual_type": "impact",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "1379",
+          "text": "숨기면 배우지 못한다. 읽히면 읽을 수 있다."
+        }
+      ],
+      "color_palette": "청회색·앰버·녹색"
+    },
+    {
+      "panel_id": "p9-2",
+      "page_number": 9,
+      "scene_number": 9,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 앰버 빛을 받지만 고개는 녹색 화면으로 돌린다. 안경 한 렌즈는 앰버, 다른 렌즈는 녹색이다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "얼굴 반측 근경",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "답이 아니라, 선택의 대가군요."
+        }
+      ],
+      "color_palette": "청회색·앰버·녹색"
+    },
+    {
+      "panel_id": "p9-3",
+      "page_number": 9,
+      "scene_number": 9,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 스치친이 앰버 단말의 케이블을 따라가다 빈 암부에서 멈춘다. 케이블 너머 인물이나 얼굴은 보이지 않는다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "바닥 추적샷",
+      "characters_in_frame": [
+        "스치친"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "스치친",
+          "text": "저걸 누가 썼는지는 아직 몰라."
+        }
+      ],
+      "color_palette": "청회색·앰버·녹색"
+    },
+    {
+      "panel_id": "p10-1",
+      "page_number": 10,
+      "scene_number": 10,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 과거 제출 보고서 꾸러미를 펼쳐 자신이 쓴 불규칙한 화살표 모양을 본다. 녹색 화면에 같은 화살표 기하가 자란다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "책상 탑숏",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "제가 남긴 흔적이 저쪽의 길이 됐어요."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p10-2",
+      "page_number": 10,
+      "scene_number": 10,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 양동이 봉인 원본과 공개용 복제를 다른 트레이에 나눠 놓는다. 두 트레이 사이에는 넓은 청회색 여백이 있다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "양쪽 트레이 와이드",
+      "characters_in_frame": [
+        "양동"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "양동",
+          "text": "사료를 다 내놓지 않아도, 관찰 결과는 남길 수 있어요."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p10-3",
+      "page_number": 10,
+      "scene_number": 10,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 스치친이 왕먀오의 노트를 덮지 않고 손으로 페이지 끝을 고정한다. 벽의 감시 렌즈가 셋을 내려다본다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "렌즈 하이앵글",
+      "characters_in_frame": [
+        "스치친",
+        "왕먀오",
+        "양동"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "스치친",
+          "text": "겁먹은 걸 숨기면 수사는 끝이야."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p10-4",
+      "page_number": 10,
+      "scene_number": 10,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 녹색 화면의 미처리 구역과 이미 학습된 갈래를 동시에 가리킨다. 빛이 얼굴에 반반 나뉜다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "정면 중경",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "impact",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "그럼 무엇을 읽히고, 무엇을 되읽을지 정해야죠."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p11-1",
+      "page_number": 11,
+      "scene_number": 11,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 풀페이지 무언. 불 꺼진 제네바 관제실 중앙에 작은 왕먀오가 혼자 서 있다. 높은 벽면의 녹색 소페르 패치 기하는 인간의 버그 리포트에서 뻗은 우회 갈래를 거대하게 복제한다. 바닥에는 왕먀오의 손 그림자와 기하의 그림자가 같은 모양으로 겹친다. 멀리 작은 앰버 창만 열린 채 얼굴 없는 어둠을 비춘다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "풀페이지 상부 극와이드",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "silence",
+      "text": [],
+      "color_palette": "청회색·녹색·검정"
+    },
+    {
+      "panel_id": "p12-1",
+      "page_number": 12,
+      "scene_number": 12,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 스치친이 관제실 천장 감시 렌즈 바로 아래에 선다. 왕먀오와 녹색 화면은 뒤에서 한 줄로 겹친다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "로우앵글",
+      "characters_in_frame": [
+        "스치친",
+        "왕먀오"
+      ],
+      "visual_type": "impact",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "스치친",
+          "text": "감시카메라를 들여다보는 건 죄수가 아니라 죄수를 보는 놈이 먼저다."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p12-2",
+      "page_number": 12,
+      "scene_number": 12,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 스치친의 손가락이 렌즈 반사 속 녹색 블록의 시선 방향을 되짚는다. 왕먀오가 고개를 들어 같은 방향을 본다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "렌즈 반사 극근접",
+      "characters_in_frame": [
+        "스치친",
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "스치친",
+          "text": "놈들이 우리를 보는 자리를 보자."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p12-3",
+      "page_number": 12,
+      "scene_number": 12,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 읽히는 보고서의 우회 갈래와 그 직후 늘어난 녹색 갈래를 두 투명판에 분리한다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "투명판 탑숏",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "배우는 흔적도 패치 로그에 남는다면 추적할 수 있어요."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p12-4",
+      "page_number": 12,
+      "scene_number": 12,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 양동이 관제실 탁자에 관찰 기록용 빈 트레이를 놓는다. 제출 자료 트레이와 간격을 두어 별도 경로를 만든다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "책상 사선 와이드",
+      "characters_in_frame": [
+        "양동",
+        "왕먀오",
+        "스치친"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "양동",
+          "text": "제출과 관찰을 분리해 기록하죠."
+        }
+      ],
+      "color_palette": "청회색·녹색"
+    },
+    {
+      "panel_id": "p13-1",
+      "page_number": 13,
+      "scene_number": 13,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 사적인 연상 노트는 닫힌 상자에 넣고, 이미 검증한 최소 버그 사실만 빈 카드로 분리한다. 창가 청회색 빛이 두 묶음을 구분한다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "상부 탑숏",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "증거만 보냅니다. 사고의 초안은 여기 둡니다."
+        }
+      ],
+      "color_palette": "청회색·녹색·앰버"
+    },
+    {
+      "panel_id": "p13-2",
+      "page_number": 13,
+      "scene_number": 13,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 스치친이 녹색 패치 화면의 변화 관찰 지점을 투명한 빈 틀로 잡는다. 틀 안엔 글자 없는 블록과 톱니파만 있다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "어깨 너머 중경",
+      "characters_in_frame": [
+        "스치친"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "스치친",
+          "text": "답보다, 답이 생기는 습관을 봐."
+        }
+      ],
+      "color_palette": "청회색·녹색·앰버"
+    },
+    {
+      "panel_id": "p13-3",
+      "page_number": 13,
+      "scene_number": 13,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오와 양동이 각자 별도의 복제본을 들어 서로 확인한다. 뒤의 앰버 창은 작게 남고 인물은 없다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "대칭 투샷",
+      "characters_in_frame": [
+        "왕먀오",
+        "양동"
+      ],
+      "visual_type": "impact",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "읽히는 대신, 학습의 흔적을 읽겠습니다."
+        }
+      ],
+      "color_palette": "청회색·녹색·앰버"
+    },
+    {
+      "panel_id": "p14-1",
+      "page_number": 14,
+      "scene_number": 14,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 왕먀오가 최소 사실 카드 한 장만 제출 슬롯에 밀어 넣는다. 나머지 초안 상자는 봉인 상태다. 손끝은 떨리지만 움직임은 멈추지 않는다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "손 극근접",
+      "characters_in_frame": [
+        "왕먀오"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "왕먀오",
+          "text": "한 건만. 반응의 형태를 기록해요."
+        }
+      ],
+      "color_palette": "청회색·녹색·앰버"
+    },
+    {
+      "panel_id": "p14-2",
+      "page_number": 14,
+      "scene_number": 14,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 녹색 비인간형 패치 블록이 한 갈래를 고치는 동시에 다른 옆길을 새로 접는다. 왕먀오와 스치친은 화면의 결과보다 접힌 흔적을 본다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "화면과 두 사람 투샷",
+      "characters_in_frame": [
+        "왕먀오",
+        "스치친"
+      ],
+      "visual_type": "normal",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "스치친",
+          "text": "고친 자리보다 피한 자리를 봐."
+        }
+      ],
+      "color_palette": "청회색·녹색·앰버"
+    },
+    {
+      "panel_id": "p14-3",
+      "page_number": 14,
+      "scene_number": 14,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 양동이 두 시점의 투명 기록판을 겹친다. 녹색 블록 안에 빈 어두운 틈이 반복되지만 의미는 아직 확정하지 않는다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "투과광 클로즈업",
+      "characters_in_frame": [
+        "양동"
+      ],
+      "visual_type": "impact",
+      "text": [
+        {
+          "kind": "dialogue",
+          "speaker": "양동",
+          "text": "같은 빈틈이 다시 남아요. 원인은 아직 모릅니다."
+        }
+      ],
+      "color_palette": "청회색·녹색·앰버"
+    },
+    {
+      "panel_id": "p15-1",
+      "page_number": 15,
+      "scene_number": 15,
+      "description": "Bold clean ink linework, flat vibrant cell-shaded colors, rounded expressive character designs, dramatic but playful composition, distinctive 1980s Akira Toriyama manga aesthetic. Simple but expressive backgrounds with bold black shadows. Clean panel borders, dynamic perspective. 풀페이지 무언. 좌측 제네바 관제실의 왕먀오·스치친·양동은 녹색 패치 화면 속 반복되는 검은 빈칸을 바라본다. 우측 위치 불명의 소페르 비인간형 모니터링은 인류 보고서의 빈 카드들을 읽고 있다. 두 화면은 서로를 무한히 반사한다. 중앙 작은 앰버 창 뒤편에 EP014 계승의 역광 실루엣이 작게 있으나 얼굴·손·정체는 절대 보이지 않는다. 맨 안쪽 반복 화면들에서 같은 검은 빈칸만 끝내 채워지지 않는다. No letters, numbers, symbols or legible marks in the image; leave clear negative space for later text overlay.",
+      "camera_angle": "풀페이지 대칭 심원근",
+      "characters_in_frame": [
+        "왕먀오",
+        "스치친",
+        "양동",
+        "1379"
+      ],
+      "visual_type": "silence",
+      "text": [],
+      "color_palette": "청회색·녹색·앰버·검정"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "current_episode": "EP014",
+  "current_episode": "EP015",
   "current_phase": "phase6_release",
   "episodes": {
     "EP001": {
@@ -743,6 +743,64 @@
       "season": 3,
       "source": "episodes/EP014/story/source-story.md",
       "note": "2026-11-24 새벽 생산 크론 착수 — 승인된 시즌3 아크 실행 (agent:daeguru cron:cle3-daily-production)"
+    },
+    "EP015": {
+      "title": "미러",
+      "status": "in_progress",
+      "current_phase": "phase6_release",
+      "phases": {
+        "phase0": {
+          "status": "completed",
+          "score": null,
+          "note": "시즌3 각색안 승인(2026-11-19 08:34) — 6화 아크 내 S3E04 실행"
+        },
+        "phase0.5": {
+          "status": "completed",
+          "score": null,
+          "note": "EP001~014 성경·화풍 계승"
+        },
+        "phase1": {
+          "status": "completed",
+          "score": 44,
+          "note": "15쪽 45컷, 무언 풀페이지 4장. Story Lock은 사람 결정 대기; Phase 1 자기평가 44/50.",
+          "prompt_version": "v5.1-single-source-s3e04-charlock-v6",
+          "sub_files": [
+            "story/analysis.md",
+            "story/outline.md",
+            "story/scenes.md",
+            "script/script.md",
+            "script/script.json",
+            "script/panel-script.json"
+          ]
+        },
+        "phase2": {
+          "status": "completed",
+          "score": null,
+          "note": "EP006 성경 계승 — 왕머여·스치친 규칙 유지(CHARLOCK v6 canonical 선행 독해), 닥터슬럼프풍 STYLE_BLOCK"
+        },
+        "phase3": {
+          "status": "completed",
+          "score": null,
+          "note": "panel-script 정본 → gen-storyboard 결정론적 파생(사전 예방 v4). 15p/45컷."
+        },
+        "phase4": {
+          "status": "completed",
+          "score": null,
+          "note": "45/45 — 3-way 병렬(codex x1/x2/x3) + CHARLOCK v6. PNG 최적화 1.2MB 정책 준수(최대 1,197,619B)."
+        },
+        "phase5": {
+          "status": "completed",
+          "score": 39,
+          "note": "SVG 파이널 45/45 렌더링, 오버레이 박스 41, QA 39/50(자동 정적 검증), 미리보기 뷰어 생성"
+        },
+        "phase6": {
+          "status": "pending",
+          "note": "발행 승인 대기 — 미리보기 뷰어 제출 완료"
+        }
+      },
+      "season": 3,
+      "source": "episodes/EP015/story/source-story.md",
+      "note": "2026-11-27~30 생산 — 승인된 시즌3 아크 S3E04 완성(agent:daeguru cron:cle3-daily-production). 발행 승인만 사람 대기."
     }
   },
   "art_style": {

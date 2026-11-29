@@ -246,7 +246,7 @@
       "owner": "cle3-maintainer",
       "status": "resolved",
       "waiting_since": "2026-11-18T21:00:00Z",
-      "waiting_since_basis": "cle3_daily_production_cron_2026-11-19",
+      "waiting_since_basis": "tracking_started",
       "due_at": "2026-11-21T21:00:00Z",
       "overdue_action": "무응답 시 기본안(각색안 초안 그대로)으로 시즌3를 채택해 EP012(S3E01) 착수: state 등록 후 스토리 단계(panel-script 단일 진원) 진행. 발행(release) 승인은 사람 필수로 유지.",
       "id": "season3-adaptation-approval",

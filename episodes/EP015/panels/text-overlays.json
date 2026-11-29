@@ -1,0 +1,1038 @@
+{
+  "episode_id": "EP015",
+  "version": 1,
+  "panels": [
+    {
+      "panel_id": "p1-1",
+      "page_number": 1,
+      "source_image_path": "episodes/EP015/panels/assets/p1-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p1-1.svg",
+      "canonical_signature": "064c6856c28324d63c276fc42eb2594622a42b0ac29f63ce7513b122a1367441",
+      "source_sha256": "b895ae69ebc3c9e22734d2e2a3bbc9616f83926aaee2215e00b77425b45c0b7b",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": []
+    },
+    {
+      "panel_id": "p2-1",
+      "page_number": 2,
+      "source_image_path": "episodes/EP015/panels/assets/p2-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p2-1.svg",
+      "canonical_signature": "77bce2c3d1683904d2901f14d176293ca1cde5a1094a9965062dd61dda8df5e0",
+      "source_sha256": "117ae47f3f7959d7c8fc6a00f7b1f192d4c11546c7d8788e82e0ef4bbb1de102",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "같은 길이 같은 입은 아니다.",
+          "speaker": "1379",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p2-2",
+      "page_number": 2,
+      "source_image_path": "episodes/EP015/panels/assets/p2-2.png",
+      "final_image_path": "episodes/EP015/panels/final/p2-2.svg",
+      "canonical_signature": "5861201dfd9283f411bb89a815827de9752ccb9efba06aa15919708a3f6eab2a",
+      "source_sha256": "d6e90921a0078837d31205e6ba01149b09732920e73b97baa2bd0c2222c871d5",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "대답처럼 들리지만, 신원은 여전히 비었군.",
+          "speaker": "스치친",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p2-3",
+      "page_number": 2,
+      "source_image_path": "episodes/EP015/panels/assets/p2-3.png",
+      "final_image_path": "episodes/EP015/panels/final/p2-3.svg",
+      "canonical_signature": "88bb82a2172600a2ae033a68f24c7ff18c89ed0bdffa55642ee556d858dd026c",
+      "source_sha256": "23ae6d8f093909722d9246169714e8e9386ab905921bc3d0f3abecbed8d627a2",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "발신 계통만 확인됐어요. 누가 말하는지는 아닙니다.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p2-4",
+      "page_number": 2,
+      "source_image_path": "episodes/EP015/panels/assets/p2-4.png",
+      "final_image_path": "episodes/EP015/panels/final/p2-4.svg",
+      "canonical_signature": "ada3ba9dab54f94c8bd2c1f90387df4f561f481d745178d763331c7de1232a95",
+      "source_sha256": "0c16fa9b7a351ea6b5777b6e9fa997582c459213ddd95440d1537d46e93e1583",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "창이 열렸으면, 저쪽도 우리 창을 보겠지.",
+          "speaker": "스치친",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p3-1",
+      "page_number": 3,
+      "source_image_path": "episodes/EP015/panels/assets/p3-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p3-1.svg",
+      "canonical_signature": "9b908770c3cf328272493eaeb36e729549906ffe4dd6df8c502789d63a61b92d",
+      "source_sha256": "1e19313fa5fc26a361b7b21fbf7216b8ea03b1cbed2da9dc44788784c4887f3f",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "패치가 답만 옮긴 게 아닙니다.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p3-2",
+      "page_number": 3,
+      "source_image_path": "episodes/EP015/panels/assets/p3-2.png",
+      "final_image_path": "episodes/EP015/panels/final/p3-2.svg",
+      "canonical_signature": "dfce0a3ca3eae03c4b1b1bce7b0604bd194e638ee9db6545f533a07bcae82c1b",
+      "source_sha256": "602333fb53e9712ab0084ea006468b8b59d26b6e61278f246fe0c95fc8cc2d4f",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "우리가 돌아가는 순서까지 따라왔어요.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p3-3",
+      "page_number": 3,
+      "source_image_path": "episodes/EP015/panels/assets/p3-3.png",
+      "final_image_path": "episodes/EP015/panels/final/p3-3.svg",
+      "canonical_signature": "407bfcda722bff6e9e2460d42c053419b25957705094af6e4cdbcc608790a310",
+      "source_sha256": "b17f7a551154663f677fd82080f59e776d26d7508556859de5e2a426e1d054b1",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "우연인지, 훔친 건지 가려야지.",
+          "speaker": "스치친",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p3-4",
+      "page_number": 3,
+      "source_image_path": "episodes/EP015/panels/assets/p3-4.png",
+      "final_image_path": "episodes/EP015/panels/final/p3-4.svg",
+      "canonical_signature": "bbb0cd34c6a681d9d717d245adb3bf3753f81a26646aaa3204f92a658354d400",
+      "source_sha256": "4d10043731d7ceda01d7c0ac9981f71ac00d76b939d961506f24c4807a1c3e78",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "소페르가 우리의 결론보다 질문하는 법을 베꼈습니다.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p4-1",
+      "page_number": 4,
+      "source_image_path": "episodes/EP015/panels/assets/p4-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p4-1.svg",
+      "canonical_signature": "0424f8fa91c8a4511c7482e8aa84c89ea933eab18497f57c8ac8bf93652f19e1",
+      "source_sha256": "3ad28da22bf003a00bf4e758754a50e567ac39d789554489c11c34a8835ce00a",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "출처가 다른 묶음으로 확인해요.",
+          "speaker": "양동",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p4-2",
+      "page_number": 4,
+      "source_image_path": "episodes/EP015/panels/assets/p4-2.png",
+      "final_image_path": "episodes/EP015/panels/final/p4-2.svg",
+      "canonical_signature": "44d402abc7127fc9539383c551d81d1010d795a08f13184c549796cb2ece2d7c",
+      "source_sha256": "e297ba52a95351e10abaa3b62ad1ca6207bb7c54b30530989f557644964265a1",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "오류 수정이라면 결과만 닮아야 해요.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p4-3",
+      "page_number": 4,
+      "source_image_path": "episodes/EP015/panels/assets/p4-3.png",
+      "final_image_path": "episodes/EP015/panels/final/p4-3.svg",
+      "canonical_signature": "029c6aebde9199bfd5423208ad6e74c585c42bd006ff9af07d61c59624b2145b",
+      "source_sha256": "914be31bcb139aeba9ea5674c05c4c70c847bd383c83c4fd8b438e74bab8e942",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "그런데 비유의 우회까지 남았습니다.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p4-4",
+      "page_number": 4,
+      "source_image_path": "episodes/EP015/panels/assets/p4-4.png",
+      "final_image_path": "episodes/EP015/panels/final/p4-4.svg",
+      "canonical_signature": "0681e9c9e0177bebbfef6822f9b45c16e45fbe3b256d0e5c8258760ce1e5b158",
+      "source_sha256": "d9379899a3c90073f1f01a91c2cf256fbcf66582299f2be272407112cf0fc747",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "안 보낸 것엔 안 묻었어. 제출이 문이었군.",
+          "speaker": "스치친",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p5-1",
+      "page_number": 5,
+      "source_image_path": "episodes/EP015/panels/assets/p5-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p5-1.svg",
+      "canonical_signature": "d2ab4c1caac312969d43b227caaceee48f7f8c38c9d2a79a898fb71e8051763d",
+      "source_sha256": "1f83f781e4e40014467eca0d381602ed9cffd68ded499a51702e01cdc0b92dc7",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "세 번 모두, 제출 뒤에만 나타났습니다.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p5-2",
+      "page_number": 5,
+      "source_image_path": "episodes/EP015/panels/assets/p5-2.png",
+      "final_image_path": "episodes/EP015/panels/final/p5-2.svg",
+      "canonical_signature": "f2009d216fe6ea312d4431a682439115e9453e97e8de14b85d2eebae6c52a45f",
+      "source_sha256": "6c6ce54c25956b0dbaa0477198881f46b4a657a270d811998169ca31d95d0283",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "시간 순서도 거꾸로 될 수 없어요.",
+          "speaker": "양동",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p5-3",
+      "page_number": 5,
+      "source_image_path": "episodes/EP015/panels/assets/p5-3.png",
+      "final_image_path": "episodes/EP015/panels/final/p5-3.svg",
+      "canonical_signature": "623489d10675e61da74faceeb53969358d8910433c30df6b792abad89fcb1585",
+      "source_sha256": "2a2ea8dea7667614b63456155c71ec6b7bfd18d3ab81d8e3e4413da97de43463",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "고친 건 버그 하나. 배운 건 우리가 떠올리는 방식입니다.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p5-4",
+      "page_number": 5,
+      "source_image_path": "episodes/EP015/panels/assets/p5-4.png",
+      "final_image_path": "episodes/EP015/panels/final/p5-4.svg",
+      "canonical_signature": "595d063c8ecfb5465aeb05922308ebba9c55afc1863d898ed9d6e72ad497c03f",
+      "source_sha256": "2307873b26ed5c6c5b36c20593a63098af12be0b9451e26b483ec2383fe313a5",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "무기가 그대로 누출구였네.",
+          "speaker": "스치친",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p6-1",
+      "page_number": 6,
+      "source_image_path": "episodes/EP015/panels/assets/p6-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p6-1.svg",
+      "canonical_signature": "9e196b6995c6c5fa153d4cc6a5ae53534512057fa14729e700017698bbea64fd",
+      "source_sha256": "d0bd31fdccbdea9177451d120d519aa9d6b37fc26f6db642df4c768cf343217e",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": []
+    },
+    {
+      "panel_id": "p7-1",
+      "page_number": 7,
+      "source_image_path": "episodes/EP015/panels/assets/p7-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p7-1.svg",
+      "canonical_signature": "39fde1687728436913f6be46401c4538b8bd049b23cf9f906feaf64fc8440aae",
+      "source_sha256": "eca659431e25695605688edb6678ff82d0252a88bf02543f9f71704d137d0516",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "우리가 소페르를 디버깅하는 동안, 저쪽도 우리를 디버깅했어요.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p7-2",
+      "page_number": 7,
+      "source_image_path": "episodes/EP015/panels/assets/p7-2.png",
+      "final_image_path": "episodes/EP015/panels/final/p7-2.svg",
+      "canonical_signature": "9d8c3a8bb1c9bcd10dda0454038d09dc9e7c7faacf68d9bda2bb9dd3d4820fb6",
+      "source_sha256": "0753e76f7d6850f6ae982f2102c5a078f02a06336b8af805a1421c1a520b5f91",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "지금 끊으면 이건 못 배운다.",
+          "speaker": "스치친",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p7-3",
+      "page_number": 7,
+      "source_image_path": "episodes/EP015/panels/assets/p7-3.png",
+      "final_image_path": "episodes/EP015/panels/final/p7-3.svg",
+      "canonical_signature": "8925aac1bab42536b12a94e000a0d6b83384f03870c38a73db251061d63381a3",
+      "source_sha256": "df7d0151e24b1870089fc240a2454a6ffedccfc61b95b7bd38addf4dca71c7db",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "그 대신 저 빈칸이 무엇인지도 못 봅니다.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p7-4",
+      "page_number": 7,
+      "source_image_path": "episodes/EP015/panels/assets/p7-4.png",
+      "final_image_path": "episodes/EP015/panels/final/p7-4.svg",
+      "canonical_signature": "61b063aa8d35da3b4e4ae7270844471f2ed26e4ea9218efb6431606570bc6373",
+      "source_sha256": "53e324574549577f9940ea676498d8819cac90a43fa188bc9b1f6bc5e84fe8f0",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "제출 여부와 관측 여부를 같은 결정으로 묶지 마요.",
+          "speaker": "양동",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p8-1",
+      "page_number": 8,
+      "source_image_path": "episodes/EP015/panels/assets/p8-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p8-1.svg",
+      "canonical_signature": "0696eb71527e7c06adf0651f1633b77452fcae335265da5d04321d762fc99127",
+      "source_sha256": "90b13fbee11c009a9c09b23a07127dde691b127fc3a873f57c25f1a2e4e6cd13",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "이걸 내면, 우리의 다음 발상까지 가르칩니다.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p8-2",
+      "page_number": 8,
+      "source_image_path": "episodes/EP015/panels/assets/p8-2.png",
+      "final_image_path": "episodes/EP015/panels/final/p8-2.svg",
+      "canonical_signature": "d4e4bca92835ef111c20aa6fad22a784ec442d3913efd3fb0749326900fc1406",
+      "source_sha256": "cdae2d33dd7dbc1a1890718a571f3f1cf942961ce30fae9cb3a75a23676ae4bb",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "안 내면 놈들이 안 고치는 줄은 영영 못 찾지.",
+          "speaker": "스치친",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p8-3",
+      "page_number": 8,
+      "source_image_path": "episodes/EP015/panels/assets/p8-3.png",
+      "final_image_path": "episodes/EP015/panels/final/p8-3.svg",
+      "canonical_signature": "c914d752966ed41e5df197c26f26bc00f3b4a721ac7127a4e7c06b802e19c207",
+      "source_sha256": "8527100e7c87e5934a2aa15874652c696d4f73c4b3939e987a01a9e814cb60ec",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "연구자는 증거를 내야 해요. 하지만 제가 적의 교사라면?",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p8-4",
+      "page_number": 8,
+      "source_image_path": "episodes/EP015/panels/assets/p8-4.png",
+      "final_image_path": "episodes/EP015/panels/final/p8-4.svg",
+      "canonical_signature": "991ac5f251f614a2d1f6f0eb68faa4c630da0c9c42d916c435991ba3c174ddd2",
+      "source_sha256": "0250f54e3fc8a3e4186be9616061f5e028997c77ecc0835f779153f15b126ea7",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "제출하면 배웁니다. 멈추면 무엇을 잃습니까?",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p9-1",
+      "page_number": 9,
+      "source_image_path": "episodes/EP015/panels/assets/p9-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p9-1.svg",
+      "canonical_signature": "b47e1f73815869eee7641127d849f921432e70d3da6595092c7a946e2e32bc4b",
+      "source_sha256": "7d7790c29282ac097a922be75a65503684bd8832a5ba2bf43b6eb80343d85436",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "숨기면 배우지 못한다. 읽히면 읽을 수 있다.",
+          "speaker": "1379",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p9-2",
+      "page_number": 9,
+      "source_image_path": "episodes/EP015/panels/assets/p9-2.png",
+      "final_image_path": "episodes/EP015/panels/final/p9-2.svg",
+      "canonical_signature": "28466decb1d7ebd3e6ed2f25a524c40d705f945b5885c1ace977d4aad3c6d3f6",
+      "source_sha256": "1ae850ea31e699481e6c8ca2325066ad100aa08054996141a63e51e783034e8d",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "답이 아니라, 선택의 대가군요.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p9-3",
+      "page_number": 9,
+      "source_image_path": "episodes/EP015/panels/assets/p9-3.png",
+      "final_image_path": "episodes/EP015/panels/final/p9-3.svg",
+      "canonical_signature": "96a8a03bb2a00d771ebb25c7861401b2a8e26f5f89c1921614534eb34d7bc8f6",
+      "source_sha256": "c83539976506624c4751bb79b8df541e338659fd709819d5feb3cd08a39d9d40",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "저걸 누가 썼는지는 아직 몰라.",
+          "speaker": "스치친",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p10-1",
+      "page_number": 10,
+      "source_image_path": "episodes/EP015/panels/assets/p10-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p10-1.svg",
+      "canonical_signature": "3b022c22f5cc03a1b610b9aa83926977ccd5a1b3f23b3fe4ec6bbcb2c619556c",
+      "source_sha256": "e9acb3de94ea99e427383157117f955cbc740066178c4b37058315f3349213b3",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "제가 남긴 흔적이 저쪽의 길이 됐어요.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p10-2",
+      "page_number": 10,
+      "source_image_path": "episodes/EP015/panels/assets/p10-2.png",
+      "final_image_path": "episodes/EP015/panels/final/p10-2.svg",
+      "canonical_signature": "b7c5dd06d0ccd0bc45b975b185a48868ea3d96943ed055822b561ff64b793012",
+      "source_sha256": "690c27e1a499e32392536b304637ac548e932a482a46fbe229c5df31c1eb2b60",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "사료를 다 내놓지 않아도, 관찰 결과는 남길 수 있어요.",
+          "speaker": "양동",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p10-3",
+      "page_number": 10,
+      "source_image_path": "episodes/EP015/panels/assets/p10-3.png",
+      "final_image_path": "episodes/EP015/panels/final/p10-3.svg",
+      "canonical_signature": "b046e4becf8d0b4921bb0550fcc93f734605acf18bfed5b5cef0a0ff9f7a6822",
+      "source_sha256": "6091e4ae6059936b912288b50760ead217602a8ddbca37dde5b42c096744143e",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "겁먹은 걸 숨기면 수사는 끝이야.",
+          "speaker": "스치친",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p10-4",
+      "page_number": 10,
+      "source_image_path": "episodes/EP015/panels/assets/p10-4.png",
+      "final_image_path": "episodes/EP015/panels/final/p10-4.svg",
+      "canonical_signature": "a296349e996455c6e8e7012d830b4250a8ea4d4d6b961dad0201f37dba7ad1a6",
+      "source_sha256": "6d62062a5fd160d7ede0775d9b4f62e429eb2985fa6fa7c9fb3d74c95f744568",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "그럼 무엇을 읽히고, 무엇을 되읽을지 정해야죠.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p11-1",
+      "page_number": 11,
+      "source_image_path": "episodes/EP015/panels/assets/p11-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p11-1.svg",
+      "canonical_signature": "c1910430462db54dc3efc2e9f24b9323a5be07a140fa12da2abbbd85f3e579ae",
+      "source_sha256": "591a9cb9b34f8b3a1aa29ef17ee2b877fa1af5af91b09f49c0dc328a4f562173",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": []
+    },
+    {
+      "panel_id": "p12-1",
+      "page_number": 12,
+      "source_image_path": "episodes/EP015/panels/assets/p12-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p12-1.svg",
+      "canonical_signature": "a90dd59f4e15dc49bb3c540f743e94fcd2b27c29b9b2585b8dade5d29be58130",
+      "source_sha256": "9b3bd3bd48c613fe509d5d319c7e44735fbeb143297df6605bfbb028c714a308",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "감시카메라를 들여다보는 건 죄수가 아니라 죄수를 보는 놈이 먼저다.",
+          "speaker": "스치친",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p12-2",
+      "page_number": 12,
+      "source_image_path": "episodes/EP015/panels/assets/p12-2.png",
+      "final_image_path": "episodes/EP015/panels/final/p12-2.svg",
+      "canonical_signature": "1f4fa8bdb883bbd8ebebaf9d6766d4d1dea8ec5d552c1329cd10eb0268368868",
+      "source_sha256": "11bf1409228d48c2967b3cc9bf102e3039cd4e0c0c0044d012f72e90462cfbb1",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "놈들이 우리를 보는 자리를 보자.",
+          "speaker": "스치친",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p12-3",
+      "page_number": 12,
+      "source_image_path": "episodes/EP015/panels/assets/p12-3.png",
+      "final_image_path": "episodes/EP015/panels/final/p12-3.svg",
+      "canonical_signature": "59c7862e3ad4cd34e64e8b56a6cbea7e76cf33066802e77ad22d6767557d9295",
+      "source_sha256": "f757a63493cceadeb8442c54f6bc0ce1b0eb616b0a256634e51ecfebefbf561f",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "배우는 흔적도 패치 로그에 남는다면 추적할 수 있어요.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p12-4",
+      "page_number": 12,
+      "source_image_path": "episodes/EP015/panels/assets/p12-4.png",
+      "final_image_path": "episodes/EP015/panels/final/p12-4.svg",
+      "canonical_signature": "b0465f38f2694bb30671ef3fd7be98e6217b53be2d842e8cd326724fbdb39f6e",
+      "source_sha256": "89ef0dfa7205df3be610d2f56d7a583c898b0b54ea0232ff1b028b1e02d60513",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "제출과 관찰을 분리해 기록하죠.",
+          "speaker": "양동",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p13-1",
+      "page_number": 13,
+      "source_image_path": "episodes/EP015/panels/assets/p13-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p13-1.svg",
+      "canonical_signature": "af1d83d19e9dfeff1fe6cbcf06c6c7f68727ca8da79e43ed978495fceb869e8b",
+      "source_sha256": "1fa8dfd0137786e39662bb9b39d9f4e720949d691bbcb099c74a57de46989142",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "증거만 보냅니다. 사고의 초안은 여기 둡니다.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p13-2",
+      "page_number": 13,
+      "source_image_path": "episodes/EP015/panels/assets/p13-2.png",
+      "final_image_path": "episodes/EP015/panels/final/p13-2.svg",
+      "canonical_signature": "bbda7fae2b70d1b0d22b4a1e0b75d42a3f6294e29e0137ba98d4f6cedc85402e",
+      "source_sha256": "0abbe93ca8521fb9ebdb1fb8cd492958b24bcaac37a21d6f20a1de3abaa9a95a",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "답보다, 답이 생기는 습관을 봐.",
+          "speaker": "스치친",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p13-3",
+      "page_number": 13,
+      "source_image_path": "episodes/EP015/panels/assets/p13-3.png",
+      "final_image_path": "episodes/EP015/panels/final/p13-3.svg",
+      "canonical_signature": "4cf728a56426e123e3eacd0c961e8746b1f59dbd3efcd2d925a8f263a1ad9c19",
+      "source_sha256": "ba425aaaf854f4723c7581ed4681503ed76ee0351cfccd684d7211a6a61bf1b0",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "읽히는 대신, 학습의 흔적을 읽겠습니다.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p14-1",
+      "page_number": 14,
+      "source_image_path": "episodes/EP015/panels/assets/p14-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p14-1.svg",
+      "canonical_signature": "b8fdc13fca44d080b0dbd4f33af8de0d414e54063ba0e2e52341fc999888490d",
+      "source_sha256": "365835edf4e5b893438108db7b4ca671def2fab509f64bb612244382890d94ff",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "한 건만. 반응의 형태를 기록해요.",
+          "speaker": "왕먀오",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p14-2",
+      "page_number": 14,
+      "source_image_path": "episodes/EP015/panels/assets/p14-2.png",
+      "final_image_path": "episodes/EP015/panels/final/p14-2.svg",
+      "canonical_signature": "beb053d08242ef78f01bb83e09f37da3a73a51ee551c3f849f01ca82af4a734e",
+      "source_sha256": "303ae939347cdc01452d1ce5f953b7d0d89512eb413ef4c1e4cd5c8ab990b551",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "고친 자리보다 피한 자리를 봐.",
+          "speaker": "스치친",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p14-3",
+      "page_number": 14,
+      "source_image_path": "episodes/EP015/panels/assets/p14-3.png",
+      "final_image_path": "episodes/EP015/panels/final/p14-3.svg",
+      "canonical_signature": "5079a9ca26cc908d8a0165e4ce3da88265e853fbe2f3687082bd45f494ae4afe",
+      "source_sha256": "39181b9df588c82be5e0dae4b11466c51d0fba4d2ada43b5c435254284cb4ff2",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": [
+        {
+          "kind": "dialogue",
+          "text": "같은 빈틈이 다시 남아요. 원인은 아직 모릅니다.",
+          "speaker": "양동",
+          "box": {
+            "x": 0.07,
+            "y": 0.06,
+            "w": 0.5,
+            "h": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "panel_id": "p15-1",
+      "page_number": 15,
+      "source_image_path": "episodes/EP015/panels/assets/p15-1.png",
+      "final_image_path": "episodes/EP015/panels/final/p15-1.svg",
+      "canonical_signature": "6d961964fcf436d0c205bed58aeb739545b4d3cd7027889e2d4047a97a1175c3",
+      "source_sha256": "56c70bc2cd897b58e846dfece766fbe94ef36c50f677821232f518fcaf804070",
+      "text_layout": "auto_v1",
+      "status": "draft",
+      "notes": "canonical panel-script; CHARLOCK applied",
+      "overlays": []
+    }
+  ]
+}

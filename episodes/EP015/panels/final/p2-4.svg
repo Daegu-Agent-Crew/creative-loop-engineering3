@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="997" height="498" viewBox="0 0 997 498">
+  <image href="../assets/p2-4.png" x="0" y="0" width="997" height="498" />
+  <g class="overlay overlay-dialogue">
+    <rect x="70" y="30" width="499" height="60" rx="28" fill="#ffffff" fill-opacity="0.96" stroke="#111111" stroke-width="4" />
+    <text text-anchor="middle" font-family="'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="12" font-weight="700" fill="#111111"><tspan x="320" y="64">창이 열렸으면, 저쪽도 우리 창을 보겠지.</tspan></text>
+  </g>
+</svg>
