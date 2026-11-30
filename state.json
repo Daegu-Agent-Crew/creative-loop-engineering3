@@ -1,5 +1,5 @@
 {
-  "current_episode": "EP015",
+  "current_episode": "EP016",
   "current_phase": "phase6_release",
   "episodes": {
     "EP001": {
@@ -801,6 +801,50 @@
       "season": 3,
       "source": "episodes/EP015/story/source-story.md",
       "note": "2026-11-27~30 생산 — 승인된 시즌3 아크 S3E04 완성(agent:daeguru cron:cle3-daily-production). 발행 승인만 사람 대기."
+    },
+    "EP016": {
+      "title": "패치 노트",
+      "status": "in_progress",
+      "current_phase": "phase1_story",
+      "phases": {
+        "phase0": {
+          "status": "completed",
+          "score": null,
+          "note": "시즌3 각색안"
+        },
+        "phase0.5": {
+          "status": "completed",
+          "score": null,
+          "note": "성경·화풍 계승"
+        },
+        "phase1": {
+          "status": "pending",
+          "score": null
+        },
+        "phase2": {
+          "status": "pending",
+          "score": null
+        },
+        "phase3": {
+          "status": "pending",
+          "score": null
+        },
+        "phase4": {
+          "status": "pending",
+          "score": null
+        },
+        "phase5": {
+          "status": "pending",
+          "score": null
+        },
+        "phase6": {
+          "status": "pending",
+          "score": null
+        }
+      },
+      "season": 3,
+      "source": "adaptations/season3-patch-notes/season3-story.md",
+      "note": "2026-11-30 회장님 지시 — cron v7 동기 패턴 증명 겸 직접 착수"
     }
   },
   "art_style": {
