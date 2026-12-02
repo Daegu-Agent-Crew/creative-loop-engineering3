@@ -15,3 +15,8 @@ reports/_sheet*-*.svg
 reports/_sheet*.svg
 reports/*.png
 reports/*.jpg
+
+# 생성 로그·임시 파일 (게시판 Gemini 제안 반영 2026-12-02)
+codex-*.log
+prompt-*.txt
+tmp-*
